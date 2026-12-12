@@ -4,7 +4,7 @@
 
 **Source:** *The Lyapin's Notebook: a collection of unsolved problems in Semigroup Theory* (edited by S. Bershadsky, S. Kublanovsky, G. Mashevitzky, `arXiv:2604.04763`, April 2026), **Problem 3.7 (A. A. Borisov)**:
 
-> *Describe finitely generated commutative separative $E$-semigroups.*
+> Describe finitely generated commutative separative $E$-semigroups.
 
 Here a commutative semigroup $(S, +)$ is:
 - **separative** if $x + x = x + y = y + y \implies x = y$ for all $x, y \in S$;
