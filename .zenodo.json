@@ -1,0 +1,23 @@
+{
+  "title": "Complete Resolution of Lyapin's Notebook Problem 3.7 (A. A. Borisov)",
+  "description": "A complete, standalone Lean 4 (v4.36.0, Init-only) resolution of Problem 3.7 (A. A. Borisov) from The Lyapin's notebook: a collection of unsolved problems in Semigroup Theory (edited by S. Bershadsky, S. Kublanovsky, G. Mashevitzky, arXiv:2604.04763, April 2026):",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2604.04763",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
