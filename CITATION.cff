@@ -7,4 +7,9 @@ authors:
 repository-code: "https://github.com/sntntHb/lyapin-problem-3-7-e-semigroups-lean4"
 license: MIT
 version: "1.0.0"
+doi: "10.5281/zenodo.25264812"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25264812"
+    description: "Zenodo archived release"
 date-released: "2026-12-16"
